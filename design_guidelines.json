@@ -1,0 +1,181 @@
+{
+  "project_context": {
+    "app_type": "marketing_site",
+    "industry": "Premium Financial Consulting / Due Diligence",
+    "target_audience": "Investors, business buyers, lenders, accountants, lawyers, and business owners in the Australia market",
+    "tone": "Authority, Prestige, Clarity, Trust",
+    "brand_name": "Business Due Diligence PTY LTD",
+    "taglines": ["Know Before You Invest", "Deep Insight. Smarter Decisions. Stronger Futures.", "INSPECT • ANALYZE • ASSESS • ASSURE"],
+    "contact_info": {
+      "phone": "(03) 7065 6335",
+      "email": "info@businessduediligence.com.au",
+      "address": "T7/T18, 1 Queens Road, Melbourne VIC 3004, Australia",
+      "abn": "23 700 179 264"
+    }
+  },
+  "theme": {
+    "mode": "dark-and-light-hybrid",
+    "description": "Professional Navy + Gold theme. High-contrast sections transitioning between dark navy backgrounds with gold accents and light cream backgrounds for readability.",
+    "colors": {
+      "primary": "#0f1f3f",
+      "primary_gradient": "linear-gradient(135deg, #0f1f3f 0%, #1e3a5f 100%)",
+      "accent": "#d4af37",
+      "accent_hover": "#c99a2e",
+      "background_light": "#f5f0e8",
+      "text_dark": "#0a1128",
+      "text_light": "#ffffff",
+      "white": "#ffffff"
+    }
+  },
+  "typography": {
+    "headings": {
+      "family": "Playfair Display, serif",
+      "weights": ["400", "600", "700"],
+      "strategy": "Expressive, authoritative, tight tracking for large headings. Use for hero titles and section headers."
+    },
+    "body": {
+      "family": "Manrope, sans-serif",
+      "weights": ["300", "400", "500", "600"],
+      "strategy": "Clean, geometric sans for maximum readability in data-heavy or dense text sections."
+    },
+    "scale": {
+      "h1": "text-5xl md:text-6xl lg:text-7xl tracking-tighter leading-none",
+      "h2": "text-4xl md:text-5xl lg:text-6xl tracking-tight leading-tight",
+      "h3": "text-2xl md:text-3xl lg:text-4xl tracking-tight",
+      "h4": "text-xl md:text-2xl",
+      "body": "text-base md:text-lg leading-relaxed",
+      "small": "text-sm tracking-wide uppercase"
+    }
+  },
+  "visual_enhancers": {
+    "surfaces": [
+      "Subtle grain/noise overlays over dark navy backgrounds to add texture and depth.",
+      "Service cards with 1px gold top border on hover (border-t border-accent).",
+      "Gold gradient step numbers for the Process timeline (bg-clip-text text-transparent bg-gradient-to-br from-[#d4af37] to-[#c99a2e])."
+    ],
+    "shadows": [
+      "Soft ambient shadows for light theme cards: shadow-[0_8px_30px_rgba(15,31,63,0.08)]",
+      "Dark theme glowing shadow on gold accents: shadow-[0_0_15px_rgba(212,175,55,0.3)]"
+    ],
+    "borders": "Delicate 1px borders using primary/10 or white/10. No thick borders."
+  },
+  "motion": {
+    "libraries": ["framer-motion", "lenis"],
+    "guidelines": [
+      "Kinetic Hero: Masked line-by-line reveal of the tagline and H1 using framer-motion.",
+      "Lenis: Implement smooth momentum scrolling globally.",
+      "Scroll-reveals: Sections should subtly fade in and shift up (translate-y-10) on scroll.",
+      "Micro-interactions: Hovering over service cards should expand the gold top border. Buttons should have a subtle scale-up effect or arrow translation.",
+      "Parallax/3D: Subtle mouse-move parallax on hero background images or shapes."
+    ]
+  },
+  "layouts": {
+    "grid_system": "Bento-style grids with asymmetric spans for marketing sections. Standard responsive CSS grid for services (1, 2, or 3 cols).",
+    "spacing": "Generous spacing. py-24 or py-32 for section padding. gap-8 or gap-12 for grid items."
+  },
+  "pages_and_sections": [
+    {
+      "name": "Hero",
+      "type": "kinetic",
+      "features": ["Masked line reveal", "Subtle parallax background", "Navy overlay with Gold text", "Clear primary CTA"]
+    },
+    {
+      "name": "Editorial Marquee",
+      "type": "marquee",
+      "features": ["Slow, smooth scrolling text", "Words: INSPECT • ANALYZE • ASSESS • ASSURE", "Serif font, pale background with dark navy text"]
+    },
+    {
+      "name": "About Us (Manifesto)",
+      "type": "content",
+      "features": ["Numbered chapters (01, 02, 03) in gold", "Real business photography treated with spotlight/clipped frames", "High contrast typography"]
+    },
+    {
+      "name": "Services",
+      "type": "grid",
+      "features": ["18 service cards", "Hover effect: Gold top border expands", "Icons for each service", "Clean card layout with subtle shadows"]
+    },
+    {
+      "name": "Why Choose Us",
+      "type": "list/grid",
+      "features": ["10 trust points", "Data/Metric driven typography", "Navy background with white/gold text"]
+    },
+    {
+      "name": "Our Process",
+      "type": "timeline",
+      "features": ["6 steps timeline", "Massive gold gradient step numbers", "Vertical line connector"]
+    },
+    {
+      "name": "FAQs",
+      "type": "accordion",
+      "features": ["20 questions", "Shadcn accordion component styled cleanly", "Light cream background"]
+    },
+    {
+      "name": "Contact Inquiry Form",
+      "type": "form",
+      "features": ["Fields: Name, Email, Phone, Company, Service dropdown, Message", "Shadcn Form", "Gold CTA button"]
+    },
+    {
+      "name": "Footer",
+      "type": "footer",
+      "features": ["Dark navy background", "White text", "Full contact info", "ABN number", "Links to Privacy Policy & Disclaimer"]
+    }
+  ],
+  "image_urls": [
+    {
+      "url": "https://images.unsplash.com/photo-1758518731706-be5d5230e5a5",
+      "category": "Hero / About Us",
+      "description": "Diverse business team collaborating in a modern office."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1758518729685-f88df7890776",
+      "category": "Why Choose Us / Manifesto",
+      "description": "Four professionals in a business meeting around a table."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1579532582937-16c108930bf6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHw0fHxmaW5hbmNpYWwlMjBkb2N1bWVudCUyMGFuYWx5c2lzfGVufDB8fHx8MTc4NDIwOTAxN3ww&ixlib=rb-4.1.0&q=85",
+      "category": "Services",
+      "description": "Close up of a paper with numbers, representing due diligence."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1711097383282-28097ae16b1d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwyfHxmaW5hbmNpYWwlMjBkb2N1bWVudCUyMGFuYWx5c2lzfGVufDB8fHx8MTc4NDIwOTAxN3ww&ixlib=rb-4.1.0&q=85",
+      "category": "Process",
+      "description": "Person holding paper over laptop, analyzing financial documents."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1583032586422-4a31c5386d9f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwzfHxtZWxib3VybmUlMjBjaXR5JTIwbW9kZXJuJTIwYXJjaGl0ZWN0dXJlfGVufDB8fHx8MTc4NDMxMjczOHww&ixlib=rb-4.1.0&q=85",
+      "category": "Contact / Location",
+      "description": "Melbourne city modern architecture high rise buildings."
+    },
+    {
+      "url": "https://customer-assets-lqy194kg.emergentagent.net/job_285c8799-443f-4b4c-82c2-bc941796e087/artifacts/1vky8prf_WhatsApp%20Image%202026-07-13%20at%206.27.42%20PM.jpeg",
+      "category": "Brand Logo",
+      "description": "Primary Logo for Header and Footer."
+    }
+  ],
+  "accessibility": {
+    "contrast": "Ensure all gold text on cream background meets 4.5:1 ratio. If not, darken the gold slightly for text or use navy for text and gold for accents.",
+    "aria": "Include aria-labels on buttons and forms.",
+    "testing": "All interactive and key informational elements MUST include a data-testid attribute. E.g., data-testid='hero-cta-button'."
+  },
+  "instructions_to_main_agent": [
+    "Install required packages: yarn add framer-motion @studio-freight/lenis lucide-react clsx tailwind-merge react-fast-marquee",
+    "In tailwind.config.js, map the colors exactly as defined in the theme object (e.g., primary: '#0f1f3f', accent: '#d4af37').",
+    "Do NOT center text by default. Use left-alignment for dense text and asymmetric layouts.",
+    "Use Framer Motion to create a masked line reveal for the hero section: Wrap each line of text in a div with overflow-hidden, and animate the text's translate-y from 100% to 0%.",
+    "For the Process numbers, use the 'bg-clip-text text-transparent bg-gradient-to-br from-[#d4af37] to-[#c99a2e]' trick.",
+    "Never use transparent backgrounds on headers. Use backdrop-blur with a semi-transparent navy background.",
+    "Use Playfair Display for headings and Manrope for body text."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "You tend to converge toward generic, 'on distribution' outputs. Avoid this: make creative, distinctive frontends that surprise and delight.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "You MUST NOT apply universal transition (e.g., transition: all). Always add transitions for specific interactive elements.",
+    "You MUST NOT center align the app container in global CSS.",
+    "Always use modern button styles like pill-shaped or sharp button with interaction animations.",
+    "NEVER use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯 for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Missing categories of images must NOT use placeholder text."
+  ]
+}
