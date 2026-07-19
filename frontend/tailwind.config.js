@@ -12,7 +12,22 @@ module.exports = {
         md: 'calc(var(--radius) - 2px)',
         sm: 'calc(var(--radius) - 4px)'
       },
+      fontFamily: {
+        serif: ['Playfair Display', 'serif'],
+        sans: ['Manrope', 'sans-serif'],
+      },
       colors: {
+        navy: {
+          DEFAULT: '#0f1f3f',
+          light: '#1e3a5f',
+          ink: '#0a1128',
+        },
+        gold: {
+          DEFAULT: '#d4af37',
+          dark: '#c99a2e',
+          light: '#e6c860',
+        },
+        cream: '#f5f0e8',
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
         card: {
@@ -70,11 +85,16 @@ module.exports = {
           to: {
             height: '0'
           }
+        },
+        marquee: {
+          from: { transform: 'translateX(0)' },
+          to: { transform: 'translateX(-50%)' }
         }
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
-        'accordion-up': 'accordion-up 0.2s ease-out'
+        'accordion-up': 'accordion-up 0.2s ease-out',
+        marquee: 'marquee 40s linear infinite'
       }
     }
   },
