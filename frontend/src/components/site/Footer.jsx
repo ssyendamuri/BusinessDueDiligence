@@ -31,9 +31,12 @@ export default function Footer() {
             <ul className="space-y-3">
               {NAV_LINKS.map((l) => (
                 <li key={l.href}>
-                  <a href={l.href} className="text-white/70 hover:text-gold transition-colors duration-300 text-sm">{l.label}</a>
+                  <a href={`/${l.href}`} className="text-white/70 hover:text-gold transition-colors duration-300 text-sm">{l.label}</a>
                 </li>
               ))}
+              <li>
+                <Link to="/blog" data-testid="footer-blog" className="text-white/70 hover:text-gold transition-colors duration-300 text-sm">Blog</Link>
+              </li>
             </ul>
           </div>
 
@@ -42,7 +45,7 @@ export default function Footer() {
             <ul className="space-y-3">
               {SERVICES.slice(0, 6).map((s) => (
                 <li key={s.name}>
-                  <a href="#services" className="text-white/70 hover:text-gold transition-colors duration-300 text-sm">{s.name}</a>
+                  <a href="/#services" className="text-white/70 hover:text-gold transition-colors duration-300 text-sm">{s.name}</a>
                 </li>
               ))}
             </ul>

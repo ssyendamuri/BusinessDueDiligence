@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://businessduediligence.com.au/sitemap.xml
