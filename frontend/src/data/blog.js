@@ -1,4 +1,23 @@
 // Blog content for Business Due Diligence
+//
+// ─────────────────────────────────────────────────────────────────────────────
+//  HOW TO ADD A NEW ARTICLE (quick guide)
+// ─────────────────────────────────────────────────────────────────────────────
+//  1. Copy the POST_TEMPLATE object below and paste it as a NEW item at the TOP
+//     of the POSTS array (newest first — the first item becomes the "featured"
+//     post on /blog; the rest appear in the grid).
+//  2. Fill in every field. Keep `slug` short, lowercase and hyphenated — it
+//     becomes the URL: /blog/<slug>  (must be unique).
+//  3. Build the article with `content` blocks. Supported block types:
+//       { t: "h2",   c: "Section heading" }          -> section heading
+//       { t: "p",    c: "A paragraph of text." }      -> paragraph
+//       { t: "lead", c: "Intro line before a list:" } -> bold lead-in line
+//       { t: "ul",   c: ["Item one", "Item two"] }    -> gold-tick bullet list
+//  4. Pick a `cover` image URL (landscape, ~1600px wide works best).
+//  5. Add the new URL to /app/frontend/public/sitemap.xml so search engines
+//     can find it:  <url><loc>https://businessduediligence.com.au/blog/<slug></loc></url>
+//  That's it — the listing page, article page and routing update automatically.
+// ─────────────────────────────────────────────────────────────────────────────
 
 export const POSTS = [
   {
@@ -89,3 +108,39 @@ export const getPost = (slug) => POSTS.find((p) => p.slug === slug);
 
 export const formatDate = (iso) =>
   new Date(iso).toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric" });
+
+// ─────────────────────────────────────────────────────────────────────────────
+//  ARTICLE TEMPLATE — copy this object into the TOP of the POSTS array above
+//  and replace the placeholder values. (Kept commented so it never renders.)
+// ─────────────────────────────────────────────────────────────────────────────
+/*
+{
+  slug: "your-article-url-slug",                 // unique, lowercase, hyphenated
+  title: "Your Article Title Goes Here",
+  date: "2026-08-01",                            // YYYY-MM-DD
+  readingTime: "6 min read",
+  category: "Guides",                            // e.g. Acquisitions, Guides, Risk, Compliance
+  excerpt:
+    "One or two sentences summarising the article. Shown on the /blog listing card.",
+  cover:
+    "https://images.unsplash.com/photo-XXXXXXXXXX?crop=entropy&cs=srgb&fm=jpg&q=85&w=1600",
+  content: [
+    { t: "h2", c: "First section heading" },
+    { t: "p", c: "Opening paragraph introducing the topic." },
+    { t: "p", c: "Another paragraph with more detail." },
+
+    { t: "h2", c: "A section that uses a checklist" },
+    { t: "lead", c: "Consider the following:" },
+    { t: "ul", c: [
+      "First checklist item",
+      "Second checklist item",
+      "Third checklist item",
+    ] },
+    { t: "p", c: "A closing paragraph for this section." },
+
+    { t: "h2", c: "Conclusion" },
+    { t: "p", c: "Wrap up the article here." },
+  ],
+},
+*/
+
