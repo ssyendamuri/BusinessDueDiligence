@@ -23,9 +23,11 @@ export default function Navbar() {
     >
       <nav className="max-w-[1300px] mx-auto px-5 md:px-10 h-[72px] flex items-center justify-between">
         <a href="#home" data-testid="nav-logo" className="flex items-center gap-3 group">
-          <span className="grid place-items-center w-9 h-9 rounded-full border border-gold/60 text-gold font-serif text-lg group-hover:bg-gold group-hover:text-navy transition-colors duration-300">
-            B
-          </span>
+          <img
+            src="/bdd-logo.jpeg"
+            alt="Business Due Diligence Australia logo"
+            className="w-11 h-11 rounded-full object-cover ring-1 ring-gold/50 group-hover:ring-gold transition-[box-shadow] duration-300"
+          />
           <span className="leading-none">
             <span className="block font-serif text-white text-[17px] tracking-wide">Business</span>
             <span className="block text-gold text-[10px] tracking-[0.3em] uppercase">Due Diligence</span>

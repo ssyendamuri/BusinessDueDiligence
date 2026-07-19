@@ -10,7 +10,11 @@ export default function Footer() {
         <div className="grid md:grid-cols-12 gap-12">
           <div className="md:col-span-4">
             <div className="flex items-center gap-3">
-              <span className="grid place-items-center w-10 h-10 rounded-full border border-gold/60 text-gold font-serif text-xl">B</span>
+              <img
+                src="/bdd-logo.jpeg"
+                alt="Business Due Diligence Australia logo"
+                className="w-12 h-12 rounded-full object-cover ring-1 ring-gold/50"
+              />
               <span className="leading-none">
                 <span className="block font-serif text-white text-xl">Business</span>
                 <span className="block text-gold text-[11px] tracking-[0.3em] uppercase">Due Diligence</span>
