@@ -179,7 +179,7 @@ export default function Contact() {
                 <img
                   src="/bdd-logo.jpeg"
                   alt="Business Due Diligence Australia"
-                  className="w-28 h-28 md:w-32 md:h-32 rounded-full object-cover ring-1 ring-gold/40 shadow-[0_0_30px_rgba(212,175,55,0.15)]"
+                  className="w-56 h-56 md:w-64 md:h-64 rounded-full object-cover ring-1 ring-gold/40 shadow-[0_0_30px_rgba(212,175,55,0.15)]"
                 />
                 <p className="mt-5 text-gold/85 text-[11px] md:text-xs tracking-[0.35em] uppercase">
                   Inspect &nbsp;•&nbsp; Analyze &nbsp;•&nbsp; Assess &nbsp;•&nbsp; Assure
