@@ -34,10 +34,10 @@ export default function Navbar({ solid = false }) {
           <img
             src="/bdd-logo.jpeg"
             alt="Business Due Diligence Australia logo"
-            className="w-11 h-11 rounded-full object-cover ring-1 ring-gold/50 group-hover:ring-gold transition-[box-shadow] duration-300"
+            className="w-14 h-14 rounded-full object-cover ring-1 ring-gold/50 group-hover:ring-gold transition-[box-shadow] duration-300"
           />
           <span className="leading-none">
-            <span className="block font-serif text-white text-[17px] tracking-wide">Business</span>
+            <span className="block font-serif text-white text-[19px] tracking-wide">Business</span>
             <span className="block text-gold text-[10px] tracking-[0.3em] uppercase">Due Diligence</span>
           </span>
         </Link>

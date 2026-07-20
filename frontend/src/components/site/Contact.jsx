@@ -101,7 +101,7 @@ export default function Contact() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-60px" }}
             transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-            className="relative bg-navy rounded-sm p-7 md:p-10 overflow-hidden"
+            className="relative bg-navy rounded-sm p-7 md:p-10 overflow-hidden flex flex-col"
           >
             <div className="grain-overlay" />
             {done ? (
@@ -171,6 +171,20 @@ export default function Contact() {
                   )}
                 </button>
               </form>
+            )}
+
+            {!done && (
+              <div className="relative mt-auto pt-10 flex flex-col items-center text-center">
+                <div className="w-full h-px bg-white/10 mb-8" />
+                <img
+                  src="/bdd-logo.jpeg"
+                  alt="Business Due Diligence Australia"
+                  className="w-28 h-28 md:w-32 md:h-32 rounded-full object-cover ring-1 ring-gold/40 shadow-[0_0_30px_rgba(212,175,55,0.15)]"
+                />
+                <p className="mt-5 text-gold/85 text-[11px] md:text-xs tracking-[0.35em] uppercase">
+                  Inspect &nbsp;•&nbsp; Analyze &nbsp;•&nbsp; Assess &nbsp;•&nbsp; Assure
+                </p>
+              </div>
             )}
           </motion.div>
         </div>
